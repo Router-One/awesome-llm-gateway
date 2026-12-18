@@ -32,6 +32,7 @@ Hosted services: you get an endpoint and a key, the operator runs the infrastruc
 
 Open-source software you deploy and operate yourself: full control, your infrastructure, your ops.
 
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) with a React console, offering OpenAI- and Anthropic-compatible APIs with cross-protocol conversion, upstream key-pool failover, RPM/TPM limits, and prepaid usage billing.
 - [Apache APISIX AI Gateway](https://apisix.apache.org/) — General-purpose API gateway with AI plugins for proxying, token limiting, and content moderation.
 - [Helicone AI Gateway](https://github.com/Helicone/ai-gateway) — Rust-based self-hostable gateway from the Helicone team, with routing and caching.
 - [Kong AI Gateway](https://konghq.com/products/kong-ai-gateway) — AI plugins on top of Kong Gateway: multi-provider proxying, prompt guarding, analytics.
