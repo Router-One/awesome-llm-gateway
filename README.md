@@ -19,6 +19,7 @@ Maintained by the [Router One](https://router.one) team. Entries are ordered alp
 
 Hosted services: you get an endpoint and a key, the operator runs the infrastructure.
 
+- [Ace Data Cloud](https://platform.acedata.cloud/) — Hosted gateway with an OpenAI-compatible Chat Completions endpoint for multiple model families and metered Credits billing.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) — Gateway layer on Cloudflare's edge: caching, rate limiting, retries, and analytics in front of your existing provider keys.
 - [Eden AI](https://www.edenai.co/) — Aggregated API across many AI capabilities (LLMs, vision, speech) with unified billing.
 - [OpenRouter](https://openrouter.ai/) — Large public catalog of models behind one OpenAI-compatible API, with published per-model token pricing.
