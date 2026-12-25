@@ -24,6 +24,7 @@ Hosted services: you get an endpoint and a key, the operator runs the infrastruc
 - [OpenRouter](https://openrouter.ai/) — Large public catalog of models behind one OpenAI-compatible API, with published per-model token pricing.
 - [Portkey](https://portkey.ai/) — AI gateway plus guardrails, virtual keys, and observability; also ships an open-source gateway core.
 - [Requesty](https://requesty.ai/) — Managed router with fallback and cost analytics over multiple providers.
+- [Routara](https://routara.ai/) — Hosted OpenAI-compatible gateway with model selection by catalog ID or a routing alias and optional fallback models.
 - [Router One](https://router.one) — Unified LLM API gateway: OpenAI-compatible and Anthropic-compatible endpoints for 40+ supported models, smart routing with automatic same-family fallback, per-request cost traces, per-key budgets, and native Claude Code / Codex CLI support; reachable worldwide including mainland China.
 - [Unify](https://unify.ai/) — Routing layer that picks models per prompt based on quality/cost/latency benchmarks.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) — Managed gateway tightly integrated with the Vercel platform and AI SDK ecosystem.
