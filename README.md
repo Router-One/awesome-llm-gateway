@@ -38,6 +38,7 @@ Open-source software you deploy and operate yourself: full control, your infrast
 - [LiteLLM](https://github.com/BerriAI/litellm) — The most widely used open-source LLM proxy: 100+ providers behind an OpenAI-compatible API, with routing, budgets, and a managed tier.
 - [One API](https://github.com/songquanpeng/one-api) — Self-hosted multi-provider key management and OpenAI-compatible distribution station, popular in the Chinese-speaking ecosystem.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) — Open-source core of Portkey: a lightweight gateway with fallback, retries, and load balancing.
+- [RK Gateway](https://github.com/ReiKappel/rk-gateway) — Self-hosted OpenAI and Anthropic-compatible FastAPI gateway with semantic complexity routing, Agent Loop Guard, Redis caching, per-key hard USD budgets, and encrypted BYOK (including native xAI/Grok).
 - [TensorZero](https://github.com/tensorzero/tensorzero) — Open-source gateway with built-in experimentation, observability, and optimization feedback loops.
 
 ## Routing frameworks & research
